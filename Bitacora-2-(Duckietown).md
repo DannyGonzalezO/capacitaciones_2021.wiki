@@ -1,0 +1,9 @@
+## Objetivos:
+En el desafío de esta semana, el objetivo fue experimentar con el código que define el movimiento del Duckiebot en la simulación Gym Duckietown, de forma de darle las funciones que se estimen necesarias, aparte de subir por constantemente los avances a GitHub.
+## Desarrollo:
+# Movimiento:
+El primer acercamiento a resolver el desafío fue incluir los movimientos horizontales y el retroceso. Esto lo realicé rapidamente al entender los parametros de velocidad angular y tangencial, pero me surgió la duda sobre el avance diagonal y la detección de dos teclas a la vez. Después de probar códigos y preguntar al equipo docente, pude ver que esto correspondía a una limitación de la librería de Python, por lo que buscando alternativas para aún incluir el movimiento diagonal, apliqué las teclas "Q" y "E" como avances diagonales con valores de avance y rotación al mismo tiempo. Finalmente, tambien añadí un "Turbo" con la tecla "P" para avanzar más rapido.
+# GitHub:
+Después de la cátedra, cree mi cuenta de GitHub y probé los comandos que fueron mostrados para guardar el proceso en la nube, a primera instancia tuve un problema con la ubicación del archivo editado e hice un "/cd" extra donde no pude hacer el "push" correctamente. Luego lo corrregí y pude guardar el primer progreso correctamente, para las siguientes ediciones seguí los mismos pasos y lo pude realizar sin problemas.
+## Aprendizaje:
+Pude experimentar y entender el código de movimiento del Duckiebot, sus funciones y limitaciones, así como acostumbrarme a la interfaz de GitHub y a subir las ediciones de mis archivos constantemente
