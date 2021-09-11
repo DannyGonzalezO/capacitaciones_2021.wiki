@@ -12,7 +12,7 @@ Luego, visualicé las funciones morfólogicas y estaban aplicadas correctamente,
 ## GitHub:
 También tuvimos que actualizar los archivos del repositorio local a partir de los cambios del repositorio original "Duckietown-chile", acá la única complicación que tuve fue la aparición de una pestaña que pedía dar razones al cambio ejecutado, de la cual era complejo de salir, por lo que pedí ayuda al cuerpo docente, donde aprendí que se puede cerrar la ventana escribiendo ":qw" (o ":wq", probar los dos)..
 
-#Aprendizaje:
+# Aprendizaje:
 Solo tenía nociones sobre como funcionaba la visión computacional, pero con la cátedra entendí mejor sus conceptos y aplicaciones, como las escalas de colores, la representación de imagenes como matrices, las transformaciones morfólogicas, la creación de mascaras y la detección de figuras aprovechando estas herramientas como filtros. También, después de hacer la actividad me sentí comodo con las funciones de OpenCV, entendiendo la mayoría de parametros y como aprovecharlos.
 
 
